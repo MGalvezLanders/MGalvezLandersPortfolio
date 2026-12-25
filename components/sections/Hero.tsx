@@ -128,7 +128,7 @@ export default function Hero() {
           </span>
           <span
             data-hero-second
-            className="block overflow-hidden text-5xl sm:text-6xl md:text-7xl lg:text-[8rem] text-ink-primary"
+            className="block overflow-hidden text-4xl sm:text-6xl md:text-7xl lg:text-[8rem] text-ink-primary"
           >
             {renderLetters('GALVEZ LANDERS', 'b')}
           </span>
