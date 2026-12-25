@@ -49,6 +49,7 @@ export type Project = {
   comingSoon?: boolean
   practice?: boolean
   privateProject?: boolean
+  previewImage?: string
 }
 
 export const projects: Project[] = [
@@ -72,7 +73,6 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://latam-pay-frontend.vercel.app/',
     badge: 'Proyecto Final',
-    featured: true,
   },
   {
     slug: 'monetae-intranet',
@@ -98,6 +98,45 @@ export const projects: Project[] = [
     badge: 'Freelance',
     badgeNote: 'Proyecto privado — código confidencial',
     privateProject: true,
+    practice: true,
+  },
+  {
+    slug: 'fiesta-trc',
+    title: 'Fiesta TRC — Sistema de Ticketing',
+    description:
+      'Plataforma de venta de entradas en producción para el Tucumán Rugby Club. Pago integrado con MercadoPago Checkout Pro, generación de QR individual por ticket, escáner de acceso en tiempo real y panel de administración protegido. Emails transaccionales automáticos con Resend y base de datos en Supabase con Row Level Security.',
+    stack: [
+      'Next.js',
+      'React 19',
+      'TypeScript',
+      'TailwindCSS',
+      'Supabase',
+      'MercadoPago',
+      'Resend',
+      'Vercel',
+    ],
+    liveUrl: 'https://fiestatrc.online/',
+    badge: 'Freelance',
+    featured: true,
+    previewImage: '/fiestatrc.png',
+  },
+  {
+    slug: 'aportes-club',
+    title: 'Aportes Club — TRC',
+    description:
+      'App complementaria a Fiesta TRC para recibir aportes de socios del club mediante transferencia bancaria. El socio sube su comprobante, el sistema genera y envía un QR de acceso por email de forma automática, archiva el comprobante en Supabase Storage y un cron job diario manda el resumen al admin. El QR se valida en el escáner de Fiesta TRC.',
+    stack: [
+      'Next.js',
+      'React 19',
+      'TypeScript',
+      'TailwindCSS',
+      'Supabase',
+      'Resend',
+      'Vercel Cron',
+    ],
+    liveUrl: 'https://aporte-trc.vercel.app/',
+    badge: 'Freelance',
+    featured: true,
   },
   {
     slug: 'la-gauchada',
@@ -119,6 +158,7 @@ export const projects: Project[] = [
     ],
     liveUrl: 'https://proyecto-m5-maximo-galvez-landers.vercel.app/',
     githubUrl: 'https://github.com/MGalvezLanders',
+    practice: true,
   },
   {
     slug: 'listarg',

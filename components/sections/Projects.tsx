@@ -37,7 +37,7 @@ export default function Projects() {
     return () => ctx.revert()
   }, [])
 
-  const featured = projects.find((p) => p.featured)
+  const featured = projects.filter((p) => p.featured)
   const primary = projects.filter((p) => !p.featured && !p.practice)
   const practice = projects.filter((p) => p.practice)
 
@@ -55,7 +55,7 @@ export default function Projects() {
         />
 
         <div className="flex flex-col gap-8">
-          {featured && <FeaturedCard project={featured} />}
+          {featured.map((p) => <FeaturedCard key={p.slug} project={p} />)}
           {primary.map((p) => (
             <PrimaryCard key={p.slug} project={p} />
           ))}
@@ -164,6 +164,12 @@ function FeaturedCard({ project }: { project: Project }) {
         <div className="relative aspect-[4/3] w-full overflow-hidden border border-[color:var(--color-border)] transition-colors duration-300 group-hover:color-border-accent">
           {project.comingSoon ? (
             <ComingSoonPreview title={project.title} />
+          ) : project.previewImage ? (
+            <img
+              src={project.previewImage}
+              alt={project.title}
+              className="absolute inset-0 h-full w-full object-cover object-top"
+            />
           ) : (
             <iframe
               src={project.liveUrl}
