@@ -88,19 +88,17 @@ export default function About() {
               className="text-lg leading-relaxed text-ink-primary md:text-xl"
             >
               Soy <span className="text-accent-light">Maximo Galvez Landers</span>,
-              desarrollador Full Stack de Tucumán, Argentina. Actualmente en
-              formación intensiva en el bootcamp <strong>Henry</strong> (Full Time,
-              Feb–Jun 2026), donde construyo aplicaciones reales con React,
-              TypeScript, Node.js y PostgreSQL.
+              desarrollador Full Stack de Tucumán, Argentina. Construyo aplicaciones
+              web para clientes reales: desde plataformas de compliance empresarial
+              hasta sistemas de ticketing con pagos integrados, todo en producción.
             </p>
             <p
               data-about-paragraph
               className="text-lg leading-relaxed text-ink-secondary md:text-xl"
             >
-              Lo que me diferencia: <span className="text-accent-light">aprendo rápido</span>.
-              En menos de 5 meses pasé de cero a construir e-commerces full stack
-              con autenticación, base de datos en tiempo real y deploy en
-              producción. Vengo del rugby de alto rendimiento — fui parte del{' '}
+              Lo que me diferencia: <span className="text-accent-light">entrego</span>.
+              No demos, no mockups — apps usadas por personas reales, con pagos,
+              autenticación y auditoría. Vengo del rugby de alto rendimiento — fui parte del{' '}
               <span className="text-ink-primary">Plan de Alto Rendimiento de la UAR</span>{' '}
               (Unión Argentina de Rugby) — y esa disciplina la aplico al código:
               entrega en tiempo y forma, trabajo en equipo, y nunca bajar los brazos.

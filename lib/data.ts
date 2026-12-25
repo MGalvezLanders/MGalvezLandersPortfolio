@@ -11,8 +11,6 @@ export const skillCategories: SkillCategory[] = [
       'TypeScript',
       'React 18',
       'Next.js',
-      'HTML5',
-      'CSS3',
       'TailwindCSS',
       'Vite',
       'Webflow',
@@ -20,11 +18,11 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: 'Backend',
-    skills: ['Node.js', 'Express', 'NestJS', 'REST APIs', 'Swagger', 'Auth0', 'Zod', 'PHP'],
+    skills: ['Node.js', 'Express', 'NestJS', 'REST APIs', 'Swagger', 'Auth0', 'Zod'],
   },
   {
     title: 'Bases de datos',
-    skills: ['PostgreSQL', 'Firebase (Firestore)', 'TypeORM', 'DBeaver'],
+    skills: ['PostgreSQL', 'Supabase', 'Firebase (Firestore)', 'TypeORM'],
   },
   {
     title: 'Cloud & DevOps',
@@ -98,7 +96,6 @@ export const projects: Project[] = [
     badge: 'Freelance',
     badgeNote: 'Proyecto privado — código confidencial',
     privateProject: true,
-    practice: true,
   },
   {
     slug: 'fiesta-trc',
@@ -181,8 +178,8 @@ export const projects: Project[] = [
 ]
 
 export const stats = [
-  { value: '800', suffix: '+ hs', label: 'de formación intensiva en Henry' },
-  { value: '5', suffix: '+', label: 'proyectos en producción' },
+  { value: '3', suffix: '', label: 'clientes freelance con apps en producción' },
+  { value: '7', suffix: '+', label: 'proyectos en producción' },
   { value: 'B2', suffix: '', label: 'Inglés certificado (EF SET)' },
   { value: '13', suffix: ' años', label: 'de rugby competitivo' },
 ]

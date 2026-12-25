@@ -148,8 +148,7 @@ export default function Hero() {
           data-hero-bio
           className="mt-10 max-w-2xl text-display text-xl leading-relaxed text-ink-secondary md:text-2xl"
         >
-          &ldquo;Apasionado por construir aplicaciones web modernas, escalables y con
-          atención obsesiva al detalle. Cada línea de código tiene un propósito.&rdquo;
+          &ldquo;Construyo aplicaciones que resuelven problemas reales — pagos, compliance, acceso a eventos — y las dejo corriendo en producción.&rdquo;
         </p>
 
         <div className="mt-12 flex flex-col gap-4 sm:flex-row">
